@@ -1,0 +1,13 @@
+latitude,longitude,lst_c,zone,risk_score,risk_level,risk_reasons,priority_rank
+12.955,77.53,44.0,Very High,100.0,Very High,Very high land surface temperature,1
+12.935,77.51,43.1,Very High,93.13,Very High,Very high land surface temperature,2
+12.915,77.49,42.1,Very High,85.5,Very High,Very high land surface temperature,3
+12.95,77.525,41.5,High,80.92,High,High land surface temperature,4
+12.93,77.505,40.2,High,70.99,High,High land surface temperature,5
+12.91,77.485,39.2,High,63.36,High,High land surface temperature,6
+12.945,77.52,37.8,Moderate,52.67,Moderate,Moderate land surface temperature,7
+12.925,77.5,36.5,Moderate,42.75,Moderate,Moderate land surface temperature,8
+12.907,77.482,34.5,Moderate,27.48,Moderate,Moderate land surface temperature,9
+12.94,77.515,32.4,Low,11.45,Low,Low land surface temperature,10
+12.92,77.495,31.8,Low,6.87,Low,Low land surface temperature,11
+12.96,77.535,30.9,Low,0.0,Low,Low land surface temperature,12

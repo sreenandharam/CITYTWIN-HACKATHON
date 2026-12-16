@@ -1,0 +1,7 @@
+
+area,temperature_c,green_cover_pct,built_up_pct,latitude,longitude
+Area A,36,15,75,12.9087,77.4875
+Area B,32,40,45,12.9120,77.4900
+Area C,38,10,85,12.9050,77.4840
+Area D,34,30,60,12.9150,77.4820
+Area E,31,50,35,12.9020,77.4920
