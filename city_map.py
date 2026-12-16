@@ -2,12 +2,10 @@
 import streamlit as st
 import folium
 from streamlit_folium import st_folium
-
 from database.database import (
     initialize_database,
     add_intervention,
-    get_interventions,
-    delete_intervention
+    get_interventions
 )
 
 
